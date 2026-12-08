@@ -39,3 +39,7 @@ Global: copie as pastas de `skills/` para `~/.claude/skills/` (no Windows: `%USE
 - VMware Tanzu — Netflix e Spring Boot 3: https://blogs.vmware.com/tanzu/how-netflix-increased-application-performance-with-spring-boot-3-and-java-17/
 - ByteByteGo — How Netflix runs on Java: https://blog.bytebytego.com/p/how-netflix-runs-on-java
 - arsy786/springboot-best-practices: https://github.com/arsy786/springboot-best-practices
+
+## Licença
+
+[MIT](LICENSE)
