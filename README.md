@@ -1,6 +1,14 @@
 # agentic-skills-hub
 
-Coleção de skills para agentes de código (Claude Code). Primeiro conjunto: **Spring Boot Enterprise**.
+Coleção de skills para agentes de código (Claude Code). Conjuntos: **Java moderno (17/21/25)** e **Spring Boot Enterprise**.
+
+## Java moderno
+
+| Skill | Cobre |
+|---|---|
+| [`java-modern`](skills/java-modern/SKILL.md) | Boas práticas gerais + referências por versão: [17](skills/java-modern/references/java-17.md), [21](skills/java-modern/references/java-21.md), [25](skills/java-modern/references/java-25.md) e [migração](skills/java-modern/references/migration.md) |
+
+A skill detecta a versão alvo do projeto e só sugere recursos finais daquela versão (nada em preview).
 
 ## Skills Spring Boot Enterprise
 
@@ -25,6 +33,13 @@ Por projeto: copie as pastas de `skills/` para `<projeto>/.claude/skills/`.
 Global: copie as pastas de `skills/` para `~/.claude/skills/` (no Windows: `%USERPROFILE%\.claude\skills\`).
 
 ## Fontes
+
+- OpenJDK — JEPs integradas no JDK 25 desde o 21: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+- OpenJDK — JDK 25: https://openjdk.org/projects/jdk/25
+- InfoQ — Java 25 lançado: https://www.infoq.com/news/2025/09/java25-released
+- Azul — guia de recursos do JDK 25: https://www.azul.com/blog/a-java-champions-guide-to-jdk-25-features/
+- JSpecify: https://jspecify.dev
+- OpenRewrite — receitas de migração Java: https://docs.openrewrite.org/recipes/java/migrate
 
 - Spring Boot reference — Actuator/Observability: https://docs.spring.io/spring-boot/reference/actuator/observability.html
 - Spring Modulith (Oliver Drotbohm): https://spring.io/blog/2022/10/21/introducing-spring-modulith
